@@ -56,18 +56,7 @@ data/pdfs/
 
 ### Bước 5: Tạo file `.env`
 
-Sao chép file mẫu rồi điền API key:
-
-```bash
-# Windows
-copy .env.example .env
-# macOS / Linux
-cp .env.example .env
-```
-
-Mở `.env` và điền `GEMINI_API_KEY=...`. Không có key app vẫn tìm được đoạn liên quan, chỉ không sinh câu trả lời.
-
-> Không commit file `.env` lên Git (đã có trong `.gitignore`).
+Tạo 1 file .env rồi sau đó copy data từ file "Data cho env.txt" vào trong file env. Sau đó copy API key lấy được trên google gemini studio sau đó paste vào GEMINI_API_KEY=
 
 ### Bước 6: Build index (chỉ cần làm 1 lần)
 
