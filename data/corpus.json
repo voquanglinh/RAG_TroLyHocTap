@@ -1,0 +1,210 @@
+{
+  "documents": [
+    {
+      "document_id": "mitchell_ml",
+      "file": "MachineLearning_TomMitchell.pdf",
+      "document_title": "Machine Learning",
+      "short_name": "Mitchell – Machine Learning",
+      "author": "Tom M. Mitchell",
+      "year": 1997,
+      "course": "Machine Learning",
+      "language": "en",
+      "page_offset": 12,
+      "content_pages": [
+        13,
+        404
+      ],
+      "source_note": "McGraw-Hill, 1997 – bản PDF dùng cho mục đích học tập",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Introduction",
+          "start_page": 13
+        },
+        {
+          "number": 2,
+          "title": "Concept Learning and the General-to-Specific Ordering",
+          "start_page": 32
+        },
+        {
+          "number": 3,
+          "title": "Decision Tree Learning",
+          "start_page": 64
+        },
+        {
+          "number": 4,
+          "title": "Artificial Neural Networks",
+          "start_page": 93
+        },
+        {
+          "number": 5,
+          "title": "Evaluating Hypotheses",
+          "start_page": 140
+        },
+        {
+          "number": 6,
+          "title": "Bayesian Learning",
+          "start_page": 166
+        },
+        {
+          "number": 7,
+          "title": "Computational Learning Theory",
+          "start_page": 213
+        },
+        {
+          "number": 8,
+          "title": "Instance-Based Learning",
+          "start_page": 242
+        },
+        {
+          "number": 9,
+          "title": "Genetic Algorithms",
+          "start_page": 261
+        },
+        {
+          "number": 10,
+          "title": "Learning Sets of Rules",
+          "start_page": 286
+        },
+        {
+          "number": 11,
+          "title": "Analytical Learning",
+          "start_page": 319
+        },
+        {
+          "number": 12,
+          "title": "Combining Inductive and Analytical Learning",
+          "start_page": 346
+        },
+        {
+          "number": 13,
+          "title": "Reinforcement Learning",
+          "start_page": 379
+        }
+      ]
+    },
+    {
+      "document_id": "cos324_notes",
+      "file": "COS324_Course_Notes.pdf",
+      "document_title": "Introduction to Machine Learning – Lecture Notes for COS 324 at Princeton University",
+      "short_name": "COS 324 Course Notes",
+      "author": "Sanjeev Arora, Simon Park, Dennis Jacob, Danqi Chen",
+      "year": 2024,
+      "course": "COS 324 – Introduction to Machine Learning (Princeton)",
+      "language": "en",
+      "page_offset": 0,
+      "content_pages": [
+        9,
+        256
+      ],
+      "source_note": "Creative Commons BY-NC-ND 2.0",
+      "chapters": [
+        {
+          "number": 0,
+          "title": "Preface",
+          "start_page": 9
+        },
+        {
+          "number": 1,
+          "title": "Linear Regression: An Introduction",
+          "start_page": 15
+        },
+        {
+          "number": 2,
+          "title": "Statistical Learning: What It Means to Learn",
+          "start_page": 29
+        },
+        {
+          "number": 3,
+          "title": "Optimization via Gradient Descent",
+          "start_page": 33
+        },
+        {
+          "number": 4,
+          "title": "Linear Classification",
+          "start_page": 47
+        },
+        {
+          "number": 5,
+          "title": "Exploring \"Data Science\" via Linear Regression",
+          "start_page": 59
+        },
+        {
+          "number": 6,
+          "title": "Clustering",
+          "start_page": 69
+        },
+        {
+          "number": 7,
+          "title": "Low-Dimensional Representation",
+          "start_page": 81
+        },
+        {
+          "number": 8,
+          "title": "n-Gram Language Models",
+          "start_page": 89
+        },
+        {
+          "number": 9,
+          "title": "Matrix Factorization and Recommender Systems",
+          "start_page": 105
+        },
+        {
+          "number": 10,
+          "title": "Introduction to Deep Learning",
+          "start_page": 115
+        },
+        {
+          "number": 11,
+          "title": "Feedforward Neural Network and Backpropagation",
+          "start_page": 125
+        },
+        {
+          "number": 12,
+          "title": "Convolutional Neural Network",
+          "start_page": 145
+        },
+        {
+          "number": 13,
+          "title": "Introduction to Reinforcement Learning",
+          "start_page": 167
+        },
+        {
+          "number": 14,
+          "title": "Markov Decision Process",
+          "start_page": 175
+        },
+        {
+          "number": 15,
+          "title": "Reinforcement Learning in Unknown Environments",
+          "start_page": 189
+        },
+        {
+          "number": 16,
+          "title": "Machine Learning and Ethics",
+          "start_page": 207
+        },
+        {
+          "number": 17,
+          "title": "Deep Learning for Natural Language Processing",
+          "start_page": 215
+        },
+        {
+          "number": 18,
+          "title": "Probability and Statistics",
+          "start_page": 225
+        },
+        {
+          "number": 19,
+          "title": "Calculus",
+          "start_page": 239
+        },
+        {
+          "number": 20,
+          "title": "Linear Algebra",
+          "start_page": 245
+        }
+      ]
+    }
+  ]
+}

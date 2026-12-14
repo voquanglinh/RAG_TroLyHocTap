@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Tạo môi trường .venv",
+      "type": "shell",
+      "command": "python -m venv .venv",
+      "windows": {
+        "command": "py -3.11 -m venv .venv"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Cài thư viện",
+      "type": "shell",
+      "command": "${command:python.interpreterPath} -m pip install -r requirements.txt",
+      "problemMatcher": []
+    }
+  ]
+}

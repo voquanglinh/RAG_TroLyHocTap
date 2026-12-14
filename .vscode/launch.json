@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Build index (fixed + recursive)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "program": "${workspaceFolder}/scripts/build_index.py"
+    },
+    {
+      "name": "1b. Xem thống kê chunk (dry run, không embed)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "program": "${workspaceFolder}/scripts/build_index.py",
+      "args": [
+        "--dry-run"
+      ]
+    },
+    {
+      "name": "2. Chạy giao diện Streamlit",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app.py"
+      ]
+    },
+    {
+      "name": "3. Đánh giá Retrieval (không tốn quota)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "program": "${workspaceFolder}/scripts/evaluate.py"
+    },
+    {
+      "name": "3b. Đánh giá + sinh câu trả lời (Gemini)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "program": "${workspaceFolder}/scripts/evaluate.py",
+      "args": [
+        "--answers"
+      ]
+    }
+  ]
+}

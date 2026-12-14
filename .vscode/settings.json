@@ -1,0 +1,8 @@
+{
+  "python.envFile": "${workspaceFolder}/.env",
+  "python.terminal.activateEnvironment": true,
+  "files.encoding": "utf8",
+  "[python]": {
+    "editor.tabSize": 4
+  }
+}

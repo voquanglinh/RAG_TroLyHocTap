@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.cache/
+indexes/*/
+indexes/chunk_stats.json
+eval/results/
+data/pdfs/*.pdf
+.ipynb_checkpoints/
