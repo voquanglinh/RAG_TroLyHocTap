@@ -153,3 +153,5 @@ Nếu ô **Model** dưới câu trả lời khác `GEMINI_LLM_MODEL` trong `.env
 - Tên model Gemini thay đổi theo thời gian. Nếu model trong `.env` không còn, code tự thử các model dự phòng
   trong `GEMINI_LLM_FALLBACKS`. Xem danh sách hiện tại tại https://ai.google.dev/gemini-api/docs/models
 - Công thức toán trong PDF bị mất định dạng khi trích xuất văn bản.
+#   R A G _ T r o L y H o c T a p  
+ 
