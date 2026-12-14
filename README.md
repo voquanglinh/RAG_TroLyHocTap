@@ -43,10 +43,8 @@ pip install -r requirements.txt
 
 Tải 2 file sau và đặt vào thư mục `data/pdfs/`, **giữ đúng tên file**:
 
-| Tên file cần đặt | Tài liệu |
-|---|---|
-| `MachineLearning_TomMitchell.pdf` | *Machine Learning*, Tom M. Mitchell (McGraw-Hill, 1997) | Link tải file: https://www.cs.cmu.edu/~tom/files/MachineLearningTomMitchell.pdf |
-| `COS324_Course_Notes.pdf` | *Introduction to Machine Learning – Lecture Notes for COS 324*, Princeton University (2024) | Link tải file: https://princeton-introml.github.io/files/COS324_Course_Notes.pdf |
+**MachineLearning_TomMitchell.pdf** => Link tải file: https://www.cs.cmu.edu/~tom/files/MachineLearningTomMitchell.pdf
+**COS324_Course_Notes.pdf** => Link tải file: https://princeton-introml.github.io/files/COS324_Course_Notes.pdf
 
 Kết quả:
 
