@@ -43,7 +43,7 @@ pip install -r requirements.txt
 
 Tải 2 file sau và đặt vào thư mục `data/pdfs/`, **giữ đúng tên file**:
 
-**MachineLearning_TomMitchell.pdf** => Link tải file: https://www.cs.cmu.edu/~tom/files/MachineLearningTomMitchell.pdf
+**MachineLearning_TomMitchell.pdf** => Link tải file: https://www.cs.cmu.edu/~tom/files/MachineLearningTomMitchell.pdf <br>
 **COS324_Course_Notes.pdf** => Link tải file: https://princeton-introml.github.io/files/COS324_Course_Notes.pdf
 
 Kết quả:
